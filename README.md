@@ -1,0 +1,9 @@
+# Today's News in One Image: sum up Sunday 6 December 2026 in a single page
+
+[![Bounty](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![Rank](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/cocolats18-svg/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1-entry/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+[![Reward](https://make.fun/badge/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1/cocolats18-svg/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1-entry/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1)
+
+`main.ts` is a deterministic, dependency-free generator (Node stdlib only, no network, no time, no randomness) that draws a single 1024x1024 newspaper front page — "The Sunday Globe" — summing up Sunday 6 December 2026, with its own built-in 5x7 bitmap font and PNG encoder (zlib deflate + CRC). It writes `entry.png` to `$MAKEFUN_OUTPUT_DIR`.
+
+Stories covered, all real and reported on 6 December 2026: the Fort Hood gunman Nidal Hasan executed by firing squad (Reuters); eight hostages killed in the separatist siege of Barrick's Reko Diq mine in Pakistan (Reuters / AP); a tunnel fire in Fujian, China, kills 26 (Xinhua / state media); MI6 chief Blaise Metreweli says over 600,000 Russian troops have been killed in Ukraine (Associated Press); a 40-degree heatwave grips eastern Australia (Australian media); sport — Isack Hadjar's maiden F1 pole in Abu Dhabi and Brentford 1-1 Manchester City (Dateline Wire); plus briefs on Mike Waltz named White House press secretary and Hezbollah's open-ended protests in Beirut. Every story on the page names its source and the date 6 December 2026.
